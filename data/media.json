@@ -1,0 +1,90 @@
+{
+  "_about": "How each project looks on the site, keyed by the exact project name in projects.json. Hand-edited; the weekly update never touches this file. images = up to 3 screenshot paths under assets/shots (phones show all, browsers and the desktop show the first); order = position on the page; desk = shown as a window on the desktop (1-3); framed = screenshots already include a phone frame (store screenshots), so no bezel is drawn; wide = note window spans the full width. Projects missing here get a plain window, a letter icon, and go last.",
+  "projects": {
+    "Try It: Baby Food Tracker": {
+      "slug": "try-it",
+      "short": "Try It",
+      "icon": "apple",
+      "color": "#FF8A65",
+      "window": "phone",
+      "alt": "Try It App Store screenshot",
+      "desk": 1,
+      "order": 1,
+      "images": [
+        "assets/shots/try-it-1.webp",
+        "assets/shots/try-it-2.webp",
+        "assets/shots/try-it-3.webp"
+      ],
+      "framed": true
+    },
+    "Genesius Polytechnic Academy (GPA)": {
+      "slug": "gpa",
+      "short": "GPA",
+      "icon": "cap",
+      "color": "#2B5BE0",
+      "window": "browser",
+      "address": "genesiusacademy.com",
+      "alt": "The Genesius Polytechnic Academy homepage: Finish school by noon. Build your future by 3.",
+      "desk": 2,
+      "order": 2,
+      "images": [
+        "assets/shots/gpa.webp"
+      ]
+    },
+    "Kalshi bot desk": {
+      "slug": "kalshi",
+      "short": "Kalshi",
+      "icon": "bot",
+      "color": "#1C1E26",
+      "window": "terminal",
+      "file": "kalshi-desk",
+      "desk": 3,
+      "order": 5
+    },
+    "Tutoring (math + CS)": {
+      "slug": "tutoring",
+      "short": "Tutoring",
+      "icon": "x2",
+      "color": "#1F9D63",
+      "window": "note",
+      "order": 3,
+      "wide": true
+    },
+    "Pump Tracker": {
+      "slug": "pumped",
+      "short": "Pumped",
+      "icon": "drop",
+      "color": "#EC6FA6",
+      "window": "phone",
+      "alt": "Pumped on iPhone",
+      "order": 4,
+      "images": []
+    },
+    "Memecoin bot desk": {
+      "slug": "memecoin",
+      "short": "Memecoin",
+      "icon": "chart",
+      "color": "#8E5CF0",
+      "window": "terminal",
+      "file": "memecoin-desk",
+      "order": 6
+    },
+    "Email triage": {
+      "slug": "automations",
+      "short": "Automations",
+      "icon": "bolt",
+      "color": "#4E5566",
+      "window": "terminal",
+      "file": "automations",
+      "order": 7
+    },
+    "Student practice sites": {
+      "slug": "practice",
+      "short": "Practice",
+      "icon": "keys",
+      "color": "#F08A24",
+      "window": "note",
+      "order": 8
+    }
+  }
+}

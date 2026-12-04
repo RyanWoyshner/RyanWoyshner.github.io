@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Tutoring (math + CS)",
+    "status": "Building",
+    "blurb": "Private tutoring in San Pedro, the South Bay and online for grades 6–12: math through Calculus, digital SAT prep, and coding.",
+    "link": "#contact",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "Genesius Polytechnic Academy (GPA)",
+    "status": "Building",
+    "blurb": "Genesius Polytechnic Academy: a small, AI-powered morning program for high schoolers in San Pedro, with CPP and SAT prep built in. Gauging family interest now. genesiusacademy.com",
+    "link": "https://genesiusacademy.com",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "Try It: Baby Food Tracker",
+    "status": "Building",
+    "blurb": "Try It: Baby Food Tracker, a free iPhone app that walks parents through 81 first foods, one new food every 3 days. Live on the App Store; a redesigned version 1.1 is in progress.",
+    "link": "https://apps.apple.com/us/app/id6758901274",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "Pump Tracker",
+    "status": "Building",
+    "blurb": "Pumped: Breast Pump Tracker, an iPhone app for tracking pumping sessions. Getting ready for the App Store.",
+    "link": "",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "Kalshi bot desk",
+    "status": "Running",
+    "blurb": "A team of AI agents (Grok bots) that research Kalshi prediction markets and paper-trade, graded against the market. Paper money only; I'm documenting what works and what doesn't.",
+    "link": "",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "Email triage",
+    "status": "Running",
+    "blurb": "AI automations: Claude agents that run my daily email triage, weekly planning and this project tracker.",
+    "link": "",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "Memecoin bot desk",
+    "status": "Up next",
+    "blurb": "What I learned running a Solana memecoin research bot desk with AI agents, paper trading only. The full write-up is an X Article.",
+    "link": "https://x.com/RyanWoyshner/status/2128900401063977284",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "Student practice sites",
+    "status": "Up next",
+    "blurb": "Practice sites I built for my students: AP CSA free-response typing practice, step-by-step Algebra 2 practice, and an interactive coding lesson a school still uses.",
+    "link": "",
+    "updated": "2026-12-04"
+  }
+]
