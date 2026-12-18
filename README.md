@@ -10,8 +10,9 @@ Plain HTML, CSS and JavaScript. No framework, no build step, no analytics or tra
 | Path | What it is |
 | --- | --- |
 | `index.html` | The page: about window, Writing, Where it started (2018), Contact |
-| `data/projects.json` | The project list. **The weekly update rewrites only this file** |
+| `data/projects.json` | The project list. **The weekly update rewrites this file and `data/writing.json`, nothing else** |
 | `data/media.json` | How each project looks: icon, color, window type, screenshots, order. Hand-edited |
+| `data/writing.json` | The Writing list (published X Articles), newest first. The weekly update adds new ones |
 | `assets/shots/` | Screenshots used by `media.json` |
 | `assets/site.css` | Styles |
 | `assets/site.js` | Builds the desktop windows, dock and project windows; sends the contact form |
@@ -32,6 +33,14 @@ Public projects from the Command Center's Projects tab:
 - `link` is optional: an `https://` address or `#contact`.
 - `updated` is `YYYY-MM-DD`. The newest date shows in the menu bar.
 - Never put anything from the Next action, Owner, Money potential or Notes columns here.
+
+## Writing (`data/writing.json`)
+
+```json
+[{ "title": "I Built an AI Memecoin Trading Desk. Here's What the Data Showed", "url": "https://x.com/RyanWoyshner/status/…", "kind": "X Article", "date": "2026-12-04" }]
+```
+
+Only published long-form X Articles, with their real x.com link. If the file fails to load, the page keeps the list written in `index.html`.
 
 ## Looks (`data/media.json`)
 

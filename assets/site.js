@@ -319,6 +319,26 @@
     slot.dateTime = raw;
   }
 
+  // ---------- writing (data/writing.json) ----------
+
+  function renderWriting(list) {
+    const items = (Array.isArray(list) ? list : [])
+      .filter((w) => w && typeof w.title === "string" && w.title.trim() && safeHref(w.url) && !safeHref(w.url).startsWith("#") && parseDay(w.date))
+      .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+    if (!items.length) return; // keep the list that's in the HTML
+    const ul = document.getElementById("writing-list");
+    ul.textContent = "";
+    for (const w of items) {
+      const li = el("li");
+      const a = el("a", null, w.title.trim());
+      a.href = safeHref(w.url);
+      const meta = el("span", "notes-meta", (safeWord(w.kind, "Post")) + ", ");
+      meta.append(timeEl(parseDay(w.date), w.date));
+      li.append(a, meta);
+      ul.append(li);
+    }
+  }
+
   // ---------- dragging windows on wide screens ----------
 
   function setupDrag() {
@@ -461,6 +481,8 @@
       box.textContent = "";
       box.append(el("p", "note-plain", "The project list didn't load. Refresh the page to try again."));
     });
+
+  getJSON("data/writing.json").then(renderWriting).catch(() => {});
 
   setupForm();
 })();
