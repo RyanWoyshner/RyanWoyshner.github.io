@@ -54,5 +54,12 @@
     "blurb": "Practice sites I built for my students: AP CSA free-response typing practice, step-by-step Algebra 2 practice, and an interactive coding lesson a school still uses.",
     "link": "",
     "updated": "2026-12-04"
+  },
+  {
+    "name": "Biblele (Bible word game)",
+    "status": "Building",
+    "blurb": "Biblele: a daily Bible verse game I built by hand. Guess the missing word, then the book, chapter and verse, with a new verse every day from all 73 books of the Catholic Bible. biblele.replit.app",
+    "link": "https://biblele.replit.app",
+    "updated": "2026-12-24"
   }
 ]

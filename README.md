@@ -49,7 +49,7 @@ Keyed by the exact project name. Each entry can set:
 
 - `window`: `phone` (up to 3 screenshots), `browser` (one screenshot), `terminal` (the blurb as a README) or `note` (big icon)
 - `images`: screenshot paths under `assets/shots/`. With none, the window shows the app's icon on its color, never a fake screenshot
-- `icon`, `color`, `short` (dock label), `slug` (the `#p-…` link), `order`, `desk` (1–3: shown on the desktop), `wide`
+- `logo` (an image used as the icon, for projects that have one), `icon`, `color`, `short` (dock label), `slug` (the `#p-…` link), `order`, `desk` (1–3: shown on the desktop), `wide`
 
 A new project that isn't in `media.json` still shows up, as a note window with a letter icon, at the end.
 

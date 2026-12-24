@@ -226,6 +226,7 @@ a:hover { text-decoration-thickness: 2px; }
   box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.12);
 }
 .app-icon svg { width: 28px; height: 28px; }
+.app-icon img { display: block; width: 100%; height: 100%; border-radius: inherit; }
 .dock-label { font-size: 12px; font-weight: 700; line-height: 1.2; text-align: center; }
 
 @media (min-width: 700px) {

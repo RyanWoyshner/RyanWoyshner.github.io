@@ -84,7 +84,12 @@
     const span = el("span", className || "app-icon");
     span.style.background = m.color;
     span.setAttribute("aria-hidden", "true");
-    if (ICONS[m.icon]) span.innerHTML = ICONS[m.icon];
+    if (m.logo) {
+      const img = el("img");
+      img.src = m.logo;
+      img.alt = "";
+      span.append(img);
+    } else if (ICONS[m.icon]) span.innerHTML = ICONS[m.icon];
     else if (m.icon === "x2") span.textContent = "x²";
     else span.textContent = m.short.charAt(0).toUpperCase();
     return span;
@@ -178,6 +183,7 @@
           slug,
           short,
           icon: typeof raw.icon === "string" ? raw.icon : "",
+          logo: safeImage(raw.logo),
           color: safeColor(raw.color),
           window: kind,
           images: (Array.isArray(raw.images) ? raw.images : [raw.image]).map(safeImage).filter(Boolean).slice(0, 3),

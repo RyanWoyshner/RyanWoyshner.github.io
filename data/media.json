@@ -1,5 +1,5 @@
 {
-  "_about": "How each project looks on the site, keyed by the exact project name in projects.json. Hand-edited; the weekly update never touches this file. images = up to 3 screenshot paths under assets/shots (phones show all, browsers and the desktop show the first); order = position on the page; desk = shown as a window on the desktop (1-3); framed = screenshots already include a phone frame (store screenshots), so no bezel is drawn; wide = note window spans the full width. Projects missing here get a plain window, a letter icon, and go last.",
+  "_about": "How each project looks on the site, keyed by the exact project name in projects.json. Hand-edited; the weekly update never touches this file. images = up to 3 screenshot paths under assets/shots (phones show all, browsers and the desktop show the first); order = position on the page; desk = shown as a window on the desktop (1-3); framed = screenshots already include a phone frame (store screenshots), so no bezel is drawn; wide = note window spans the full width; logo = image used as the icon instead of a line icon. Projects missing here get a plain window, a letter icon, and go last.",
   "projects": {
     "Try It: Baby Food Tracker": {
       "slug": "try-it",
@@ -39,7 +39,7 @@
       "window": "terminal",
       "file": "kalshi-desk",
       "desk": 3,
-      "order": 5
+      "order": 6
     },
     "Tutoring (math + CS)": {
       "slug": "tutoring",
@@ -56,9 +56,27 @@
       "icon": "drop",
       "color": "#EC6FA6",
       "window": "phone",
-      "alt": "Pumped on iPhone",
+      "alt": "Pumped App Store screenshot",
       "order": 4,
-      "images": []
+      "images": [
+        "assets/shots/pumped-1.webp",
+        "assets/shots/pumped-2.webp",
+        "assets/shots/pumped-3.webp"
+      ],
+      "framed": true
+    },
+    "Biblele (Bible word game)": {
+      "slug": "biblele",
+      "short": "Biblele",
+      "logo": "assets/shots/biblele-icon.webp",
+      "color": "#EAC872",
+      "window": "browser",
+      "address": "biblele.replit.app",
+      "alt": "Biblele's verse of the day: a Bible verse with one word missing, and boxes to guess the word, book, chapter and verse",
+      "order": 5,
+      "images": [
+        "assets/shots/biblele.webp"
+      ]
     },
     "Memecoin bot desk": {
       "slug": "memecoin",
@@ -67,7 +85,7 @@
       "color": "#8E5CF0",
       "window": "terminal",
       "file": "memecoin-desk",
-      "order": 6
+      "order": 7
     },
     "Email triage": {
       "slug": "automations",
@@ -76,7 +94,7 @@
       "color": "#4E5566",
       "window": "terminal",
       "file": "automations",
-      "order": 7
+      "order": 8
     },
     "Student practice sites": {
       "slug": "practice",
@@ -84,7 +102,7 @@
       "icon": "keys",
       "color": "#F08A24",
       "window": "note",
-      "order": 8
+      "order": 9
     }
   }
 }
