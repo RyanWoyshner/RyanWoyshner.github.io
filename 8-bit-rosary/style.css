@@ -1,0 +1,21 @@
+@font-face { font-family: "Jersey 15"; src: url(jersey15.woff2) format("woff2"); font-display: swap; }
+* { box-sizing: border-box; }
+html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #000; color: #fcfcfc; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main, header, footer { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 28px; }
+h1, h2, nav { font-family: "Jersey 15", ui-monospace, monospace; font-weight: 400; line-height: 1.1; }
+h1 { font-size: 56px; margin: 20px 0 4px; }
+h2 { font-size: 30px; color: #3cbcfc; margin: 36px 0 6px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 22px; }
+a { color: #fce020; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid #fce020; outline-offset: 3px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 24px; }
+nav a { padding: 8px 0; }
+nav a[aria-current] { color: #fcfcfc; text-decoration: none; }
+.art { display: block; width: 100%; height: auto; margin-top: 16px; border: 4px solid #7c7c7c; image-rendering: pixelated; }
+.lead { font-size: 20px; }
+.note { color: #bcbcbc; }
+footer { margin-top: 48px; padding-top: 16px; padding-bottom: 40px; color: #bcbcbc; font-size: 15px; }
+@media (max-width: 480px) { h1 { font-size: 46px; } }

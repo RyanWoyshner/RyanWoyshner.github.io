@@ -18,6 +18,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step, no analytics or tra
 | `assets/site.js` | Builds the desktop windows, dock and project windows; sends the contact form |
 | `assets/fonts/` | Figtree and JetBrains Mono, self-hosted (SIL Open Font License) |
 | `assets/og.png` | Link-preview image for X, LinkedIn and texts (1200×630) |
+| `8-bit-rosary/` | Help and privacy pages for the 8-Bit Rosary app. App Store Connect links here, so don't rename or move it |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are, without running Jekyll |
 
 ## Project data (`data/projects.json`)
