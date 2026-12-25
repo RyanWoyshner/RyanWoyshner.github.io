@@ -35,17 +35,17 @@
     "updated": "2026-12-04"
   },
   {
-    "name": "Email triage",
-    "status": "Running",
-    "blurb": "AI automations: Claude agents that run my daily email triage, weekly planning and this project tracker.",
-    "link": "",
-    "updated": "2026-12-04"
-  },
-  {
     "name": "Memecoin bot desk",
     "status": "Up next",
     "blurb": "What I learned running a Solana memecoin research bot desk with AI agents, paper trading only. The full write-up is an X Article.",
     "link": "https://x.com/RyanWoyshner/status/2128900401063977284",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "Email triage",
+    "status": "Running",
+    "blurb": "AI automations: Claude agents that run my daily email triage, weekly planning and this project tracker.",
+    "link": "",
     "updated": "2026-12-04"
   },
   {
