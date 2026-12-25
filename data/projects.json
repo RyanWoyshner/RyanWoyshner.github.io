@@ -15,14 +15,14 @@
   },
   {
     "name": "Try It: Baby Food Tracker",
-    "status": "Building",
-    "blurb": "Try It: Baby Food Tracker, a free iPhone app that walks parents through 81 first foods, one new food every 3 days. Live on the App Store; a redesigned version 1.1 is in progress.",
+    "status": "Shipped",
+    "blurb": "Try It: Baby Food Tracker, a free iPhone app that walks parents through 81 first foods, one new food every 3 days. Live on the App Store; a redesigned version 1.1 came out in December 2026.",
     "link": "https://apps.apple.com/us/app/id6758901274",
-    "updated": "2026-12-04"
+    "updated": "2026-12-24"
   },
   {
-    "name": "Pump Tracker",
-    "status": "Building",
+    "name": "Pumped: Breast Pump Tracker",
+    "status": "Shipped",
     "blurb": "Pumped: Breast Pump Tracker, a free iPhone app for logging pumping sessions. No account, no ads, and your data stays on your phone. Live on the App Store.",
     "link": "https://apps.apple.com/us/app/id6843158708",
     "updated": "2026-12-24"
@@ -57,7 +57,7 @@
   },
   {
     "name": "Biblele (Bible word game)",
-    "status": "Building",
+    "status": "Shipped",
     "blurb": "Biblele: a daily Bible verse game I built by hand. Guess the missing word, then the book, chapter and verse, with a new verse every day from all 73 books of the Catholic Bible. biblele.replit.app",
     "link": "https://biblele.replit.app",
     "updated": "2026-12-24"
